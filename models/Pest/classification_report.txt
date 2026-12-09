@@ -1,0 +1,18 @@
+              precision    recall  f1-score   support
+
+        ants       0.37      0.24      0.29        45
+        bees       0.74      0.58      0.65        45
+      beetle       0.21      0.16      0.18        45
+catterpillar       0.26      0.44      0.33        43
+  earthworms       0.31      0.47      0.38        45
+      earwig       0.24      0.20      0.22        45
+ grasshopper       0.64      0.16      0.25        45
+        moth       0.34      0.67      0.45        45
+        slug       0.50      0.39      0.44        46
+       snail       0.71      0.38      0.49        45
+        wasp       0.63      0.77      0.69        43
+      weevil       0.45      0.49      0.47        45
+
+    accuracy                           0.41       537
+   macro avg       0.45      0.41      0.40       537
+weighted avg       0.45      0.41      0.40       537

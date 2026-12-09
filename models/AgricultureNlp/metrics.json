@@ -1,0 +1,16 @@
+{
+    "accuracy": 0.8830275229357798,
+    "weighted_f1": 0.8710042127660332,
+    "macro_f1": 0.6902570003918612,
+    "classes": [
+        "Crop Management",
+        "Disease",
+        "Fertilizer",
+        "Irrigation",
+        "Other",
+        "Pest",
+        "Soil"
+    ],
+    "training_samples": 1741,
+    "testing_samples": 436
+}

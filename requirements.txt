@@ -1,0 +1,36 @@
+
+# Backend Framework
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic
+python-dotenv
+
+# Machine Learning
+numpy
+pandas
+scikit-learn
+xgboost
+joblib
+
+# Deep Learning (ANN + CNN)
+tensorflow
+
+# Image Processing
+Pillow
+opencv-python-headless
+
+# Data Visualization (Optional)
+matplotlib
+seaborn
+
+
+fastapi
+uvicorn[standard]
+python-multipart
+pydantic[email]
+python-jose[cryptography]
+pwdlib[argon2]
+python-multipart
+Pillow
+
